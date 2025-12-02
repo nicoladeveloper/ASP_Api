@@ -50,7 +50,7 @@ Sistema de gerenciamento que permite o cadastro, consulta, atualização e exclu
 ![MSTest](https://img.shields.io/badge/MSTest-2.2.10-512BD4?style=flat-square)
 
 
-## 🔧 Pré-requisitos
+## Pré-requisitos
 
 - [.NET 7.0 SDK](https://dotnet.microsoft.com/download/dotnet/7.0)
 - [MySQL 8.0+](https://www.mysql.com/downloads/)
@@ -107,42 +107,6 @@ A API utiliza JWT (JSON Web Tokens) para autenticação. Para acessar endpoints 
 
 Os testes utilizam mocks para simular os serviços e não dependem do banco de dados.
 
-## Exemplos de Uso
-
-### Criar um veículo
-
-```http
-POST /veiculos
-Authorization: Bearer {token}
-Content-Type: application/json
-
-{
-  "nome": "Civic",
-  "marca": "Honda",
-  "ano": 2023
-}
-```
-
-### Listar veículos com paginação
-
-```http
-GET /veiculos?pagina=1
-Authorization: Bearer {token}
-```
-
-### Atualizar um veículo
-
-```http
-PUT /veiculos/1
-Authorization: Bearer {token}
-Content-Type: application/json
-
-{
-  "nome": "Civic Type R",
-  "marca": "Honda",
-  "ano": 2023
-}
-```
 
 ## Segurança
 
